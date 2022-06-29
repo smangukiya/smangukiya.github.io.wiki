@@ -31,9 +31,8 @@ Get Enterprise addons
 Download it form here: [odoo_13.0e-20201222.gz](https://s3.console.aws.amazon.com/s3/object/**ORG**-eng-dev?region=us-west-2&prefix=dev/deployments/odoo13/odoo_13.0e-20201222.gz)
 Path: https://s3.console.aws.amazon.com/s3/object/**ORG**-eng-dev?region=us-west-2&prefix=dev/deployments/odoo13/odoo_13.0e-20201222.gz
 
-=====================
-Starting command and path
-=====================
+
+Starting command and path:
 
 Activate the virtual environment:
 source odoo13/bin/activate                           
@@ -50,7 +49,7 @@ Kill -9 <process id>
 
 Starting ORG Instance and path
 
-1. Go to path:
+1. Go to the path:
 /Users/sandipmangukiya/Odoo/odoo13/odoo13/bin
 
 2. Active the environment
